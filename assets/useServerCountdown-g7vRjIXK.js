@@ -1,0 +1,1 @@
+import{C as e,S as t}from"./index-BBOmOJrb.js";var n=e(t(),1);function r(e,t){let[r,i]=(0,n.useState)(t);return(0,n.useEffect)(()=>{if(!e){i(t);return}let n=()=>{i(Math.max(0,Math.ceil((e-Date.now())/1e3)))};n();let r=window.setInterval(n,100);return()=>window.clearInterval(r)},[e,t]),r}export{r as t};
